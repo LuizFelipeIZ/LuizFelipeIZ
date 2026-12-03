@@ -67,5 +67,3 @@ Uno o campo à tecnologia: uso **imagens de satélite, drones e Python** para tr
 </p>
 
 ---
-
-<p align="center"><i>"Do satélite ao talhão: dados que ajudam o produtor a decidir melhor."</i></p>

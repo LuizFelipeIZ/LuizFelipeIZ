@@ -21,7 +21,6 @@ Uno o campo à tecnologia: uso **imagens de satélite, drones e Python** para tr
 - 🔥 **Iniciação Científica (NIPI):** monitoramento automatizado de queimadas no Sul de MG com Landsat 8/9, Sentinel-2 e Random Forest
 - 🐝 **Extensão (Campus no Campo):** geotecnologias para mapeamento de apiários com a Associação de Apicultores de Cabo Verde (MG)
 - 🛩️ **GEGAM:** vice-coordenador do Grupo de Estudos em Geotecnologias, Agricultura e Meio Ambiente, com levantamentos por drone (ortomosaico e MDE)
-- 🎯 **Busco:** estágio em **análise de dados, geoprocessamento e agricultura de precisão**
 
 ## 🧰 Ferramentas & Tecnologias
 
